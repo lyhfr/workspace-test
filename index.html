@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flying Balloon</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            overflow: hidden;
+            background: linear-gradient(to bottom, #87CEEB, #E0F7FA);
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+        }
+        
+        .balloon {
+            width: 80px;
+            height: 100px;
+            background: #FF5252;
+            border-radius: 50% 50% 40% 40%;
+            position: relative;
+            animation: flyUp 4s ease-in forwards;
+            transform: translateY(0);
+        }
+        
+        .balloon::before {
+            content: '';
+            position: absolute;
+            width: 12px;
+            height: 80px;
+            background: #333;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 0 0 2px 2px;
+        }
+        
+        .balloon::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: #FF5252;
+            border-radius: 50%;
+            top: 100%;
+            left: 50%;
+            transform: translateX(-50%) translateY(-10px);
+        }
+        
+        @keyframes flyUp {
+            from {
+                transform: translateY(0) scale(1);
+            }
+            to {
+                transform: translateY(-100vh) scale(1.2);
+            }
+        }
+        
+        .cloud {
+            position: absolute;
+            background: white;
+            border-radius: 50%;
+            opacity: 0.8;
+        }
+        
+        .cloud:nth-child(1) {
+            width: 100px;
+            height: 40px;
+            top: 20%;
+            left: 10%;
+        }
+        
+        .cloud:nth-child(2) {
+            width: 150px;
+            height: 60px;
+            top: 30%;
+            right: 15%;
+        }
+        
+        .cloud:nth-child(3) {
+            width: 80px;
+            height: 30px;
+            top: 15%;
+            left: 50%;
+        }
+    </style>
+</head>
+<body>
+    <div class="cloud"></div>
+    <div class="cloud"></div>
+    <div class="cloud"></div>
+    <div class="balloon"></div>
+</body>
+</html>
