@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minesweeper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Minesweeper</h1>
+        
+        <div class="game-info">
+            <div class="mines-count">
+                <span>Mines:</span>
+                <span id="mine-count">10</span>
+            </div>
+            <div class="game-controls">
+                <button id="new-game">New Game</button>
+            </div>
+            <div class="timer">
+                <span>Time:</span>
+                <span id="timer">0</span>
+            </div>
+        </div>
+        
+        <div id="game-board" class="game-board"></div>
+        
+        <div class="instructions">
+            <h3>How to play:</h3>
+            <ul>
+                <li>Left-click to reveal a cell</li>
+                <li>Right-click to place/remove a flag</li>
+                <li>Numbers show how many mines are adjacent</li>
+                <li>Reveal all non-mine cells to win!</li>
+            </ul>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
